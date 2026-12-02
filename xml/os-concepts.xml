@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osConcepts subject="Operating Systems">
+  <topic id="1"><name>Process Management</name><description>States, scheduling and synchronization of processes.</description></topic>
+  <topic id="2"><name>Memory Management</name><description>Paging, segmentation and virtual memory.</description></topic>
+  <topic id="3"><name>File Systems</name><description>File organization, allocation methods and directory structures.</description></topic>
+  <topic id="4"><name>Deadlocks</name><description>Conditions, prevention and avoidance of circular waiting.</description></topic>
+</osConcepts>
