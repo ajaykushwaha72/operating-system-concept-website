@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Management | OS Concepts</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Operating System Concepts</h1>
+<button id="themeBtn" type="button">Toggle Theme</button>
+</header>
+<nav><ul><li><a href="index.html">Home</a></li><li><a href="processes.html">Process Management</a></li><li><a href="memory.html" class=active>Memory Management</a></li><li><a href="filesystems.html">File Systems</a></li><li><a href="contact.html">Feedback</a></li></ul></nav>
+<main>
+<section class="card">
+<h2>Memory Concepts</h2>
+<ul>
+<li><strong>Paging</strong> - divides memory into fixed-size pages and frames</li>
+<li><strong>Segmentation</strong> - divides memory into logical segments</li>
+<li><strong>Virtual memory</strong> - uses disk to extend RAM</li>
+</ul>
+<table>
+<caption>Paging vs Segmentation</caption>
+<tr><th>Feature</th><th>Paging</th><th>Segmentation</th></tr>
+<tr><td>Block size</td><td>Fixed</td><td>Variable</td></tr>
+<tr><td>Fragmentation</td><td>Internal</td><td>External</td></tr>
+</table>
+</section>
+<section class="card">
+<h2>FIFO Page Replacement Simulator</h2>
+<div class="row">
+<input type="text" id="refStr" placeholder="Reference string: 7 0 1 2 0 3 0 4">
+<input type="number" id="frames" placeholder="Frames" min="1" max="6" value="3">
+<button id="runFifo" type="button">Simulate</button>
+</div>
+<div id="fifoOut"></div>
+</section>
+</main>
+<footer><p>&copy; 2026 Web Technology Project | Operating System Concepts</p></footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>

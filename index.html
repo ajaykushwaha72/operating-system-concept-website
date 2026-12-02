@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | OS Concepts</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Operating System Concepts</h1>
+<button id="themeBtn" type="button">Toggle Theme</button>
+</header>
+<nav><ul><li><a href="index.html" class=active>Home</a></li><li><a href="processes.html">Process Management</a></li><li><a href="memory.html">Memory Management</a></li><li><a href="filesystems.html">File Systems</a></li><li><a href="contact.html">Feedback</a></li></ul></nav>
+<main>
+<section class="card">
+<h2>Welcome</h2>
+<p>An operating system (OS) manages hardware and provides services to programs. This site covers three core areas.</p>
+<ul>
+<li><a href="processes.html">Process management</a> - states and CPU scheduling</li>
+<li><a href="memory.html">Memory management</a> - paging and page replacement</li>
+<li><a href="filesystems.html">File systems</a> - structures and comparison</li>
+</ul>
+</section>
+<section class="card">
+<h2>Glossary Search</h2>
+<label for="search">Filter terms:</label>
+<input type="text" id="search" placeholder="e.g. kernel">
+<ul id="glossary">
+<li>Kernel - core of the OS controlling hardware</li>
+<li>Process - a program in execution</li>
+<li>Thread - lightweight unit of execution</li>
+<li>Page - fixed-size block of virtual memory</li>
+<li>Inode - metadata structure of a file in Unix</li>
+<li>Deadlock - processes waiting on each other forever</li>
+</ul>
+</section>
+</main>
+<footer><p>&copy; 2026 Web Technology Project | Operating System Concepts</p></footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>

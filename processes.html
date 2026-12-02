@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Process Management | OS Concepts</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Operating System Concepts</h1>
+<button id="themeBtn" type="button">Toggle Theme</button>
+</header>
+<nav><ul><li><a href="index.html">Home</a></li><li><a href="processes.html" class=active>Process Management</a></li><li><a href="memory.html">Memory Management</a></li><li><a href="filesystems.html">File Systems</a></li><li><a href="contact.html">Feedback</a></li></ul></nav>
+<main>
+<section class="card">
+<h2>Process States</h2>
+<ol><li>New</li><li>Ready</li><li>Running</li><li>Waiting</li><li>Terminated</li></ol>
+</section>
+<section class="card">
+<h2>Scheduling Algorithms</h2>
+<table>
+<caption>Comparison of CPU scheduling algorithms</caption>
+<thead><tr><th>Algorithm</th><th>Preemptive</th><th>Key Idea</th></tr></thead>
+<tbody>
+<tr><td>FCFS</td><td>No</td><td>First come, first served</td></tr>
+<tr><td>SJF</td><td>Optional</td><td>Shortest burst first</td></tr>
+<tr><td>Round Robin</td><td>Yes</td><td>Fixed time quantum</td></tr>
+<tr><td>Priority</td><td>Optional</td><td>Highest priority first</td></tr>
+</tbody>
+</table>
+</section>
+<section class="card">
+<h2>FCFS Calculator</h2>
+<div class="row">
+<input type="number" id="arr" placeholder="Arrival time" min="0">
+<input type="number" id="bur" placeholder="Burst time" min="1">
+<button id="addProc" type="button">Add Process</button>
+<button id="clearProc" type="button">Clear</button>
+</div>
+<table id="fcfsTable">
+<thead><tr><th>PID</th><th>Arrival</th><th>Burst</th><th>Waiting</th><th>Turnaround</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="fcfsAvg"></p>
+</section>
+</main>
+<footer><p>&copy; 2026 Web Technology Project | Operating System Concepts</p></footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>

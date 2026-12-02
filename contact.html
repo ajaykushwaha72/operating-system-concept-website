@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback | OS Concepts</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Operating System Concepts</h1>
+<button id="themeBtn" type="button">Toggle Theme</button>
+</header>
+<nav><ul><li><a href="index.html">Home</a></li><li><a href="processes.html">Process Management</a></li><li><a href="memory.html">Memory Management</a></li><li><a href="filesystems.html">File Systems</a></li><li><a href="contact.html" class=active>Feedback</a></li></ul></nav>
+<main>
+<section class="card">
+<h2>Feedback Form</h2>
+<form id="fbForm" novalidate>
+<label for="name">Name</label>
+<input type="text" id="name" name="name">
+<span class="err" id="e-name"></span>
+<label for="email">Email</label>
+<input type="email" id="email" name="email">
+<span class="err" id="e-email"></span>
+<label for="topic">Topic</label>
+<select id="topic" name="topic">
+<option value="">-- Select --</option>
+<option>Processes</option><option>Memory</option><option>File Systems</option>
+</select>
+<span class="err" id="e-topic"></span>
+<fieldset>
+<legend>Rating</legend>
+<label><input type="radio" name="rate" value="Good"> Good</label>
+<label><input type="radio" name="rate" value="Average"> Average</label>
+<label><input type="radio" name="rate" value="Poor"> Poor</label>
+</fieldset>
+<span class="err" id="e-rate"></span>
+<label for="msg">Message</label>
+<textarea id="msg" name="msg" rows="4"></textarea>
+<span class="err" id="e-msg"></span>
+<button type="submit">Submit</button>
+</form>
+<p id="formOk" class="ok"></p>
+</section>
+</main>
+<footer><p>&copy; 2026 Web Technology Project | Operating System Concepts</p></footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>

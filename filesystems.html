@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File Systems | OS Concepts</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Operating System Concepts</h1>
+<button id="themeBtn" type="button">Toggle Theme</button>
+</header>
+<nav><ul><li><a href="index.html">Home</a></li><li><a href="processes.html">Process Management</a></li><li><a href="memory.html">Memory Management</a></li><li><a href="filesystems.html" class=active>File Systems</a></li><li><a href="contact.html">Feedback</a></li></ul></nav>
+<main>
+<section class="card">
+<h2>File System Comparison</h2>
+<table>
+<caption>Common file systems</caption>
+<thead><tr><th>Name</th><th>OS</th><th>Max File Size</th></tr></thead>
+<tbody>
+<tr><td>FAT32</td><td>Windows/Others</td><td>4 GB</td></tr>
+<tr><td>NTFS</td><td>Windows</td><td>16 EB</td></tr>
+<tr><td>ext4</td><td>Linux</td><td>16 TB</td></tr>
+<tr><td>APFS</td><td>macOS</td><td>8 EB</td></tr>
+</tbody>
+</table>
+</section>
+<section class="card">
+<h2>Allocation Methods</h2>
+<details><summary>Contiguous</summary><p>Files occupy consecutive blocks. Fast but causes fragmentation.</p></details>
+<details><summary>Linked</summary><p>Each block points to the next. No external fragmentation.</p></details>
+<details><summary>Indexed</summary><p>An index block stores all block addresses.</p></details>
+</section>
+<section class="card">
+<h2>XML Data (Well-formed Check)</h2>
+<p>Loads <code>xml/os-concepts.xml</code>, parses it and checks it is well-formed.</p>
+<button id="loadXml" type="button">Load XML</button>
+<p id="xmlStatus"></p>
+<ul id="xmlList"></ul>
+</section>
+</main>
+<footer><p>&copy; 2026 Web Technology Project | Operating System Concepts</p></footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>
